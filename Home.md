@@ -1,0 +1,38 @@
+Mettre en place un service web
+
+DNS :
+
+installer bind 9
+# sudo apt-get install bind9
+créer le fichier de dossier "zones"
+# mkdir /etc/bind/zones
+copier le ficher de base (/etc/bind/db.local)
+# cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
+le configurer
+# nano /etc/bind/zones/db.wt11.ephec-ti.be
+;
+; BIND data file for local loopback interface
+;
+$TTL 604800
+@ IN SOA bind.wt11.ephec-ti.be. mail.wt11.ephec-ti.be. (
+4 ; Serial
+3000 ; Refresh
+3600 ; Retry
+2419200 ; Expire
+604800 ) ; Negative Cache TTL
+;
+@ IN NS bind.wt11.ephec-ti.be.
+
+bind IN A 51.255.40.216
+www IN A 51.255.40.216
+b2b IN A 51.255.40.216
+intranet IN A 51.255.40.216
+
+configurer /etc/bind/named.conf.local (nano)
+zone "wt11.ephec-ti.be"{
+type master;
+file "/etc/bind/zones/db.wt11.ephec-ti.be";
+};
+
+redémarrer le service
+# service bind9 restart

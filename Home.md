@@ -46,7 +46,7 @@ b2b IN A 51.255.40.216
 intranet IN A 51.255.40.216
 
 
-configurer /etc/bind/named.conf.local (nano)
+* configurer /etc/bind/named.conf.local (nano)
 
 zone "wt11.ephec-ti.be"{
 
@@ -56,5 +56,5 @@ file "/etc/bind/zones/db.wt11.ephec-ti.be";
 
 };
 
-redémarrer le service
-# service bind9 restart
+* redémarrer le service
+> `service bind9 restart`

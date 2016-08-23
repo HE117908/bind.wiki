@@ -10,8 +10,11 @@
 
 * copier le ficher de base (/etc/bind/db.local)
 > `cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be`
-le configurer
-# nano /etc/bind/zones/db.wt11.ephec-ti.be
+
+* le configurer
+> `nano /etc/bind/zones/db.wt11.ephec-ti.be`
+
+
 ;
 ; BIND data file for local loopback interface
 ;

@@ -1,9 +1,9 @@
-Mettre en place un service web
+# Mettre en place un service web
 
-DNS :
+## DNS :
 
-installer bind 9
-# sudo apt-get install bind9
+* installer bind 9
+> `sudo apt-get install bind9`
 créer le fichier de dossier "zones"
 # mkdir /etc/bind/zones
 copier le ficher de base (/etc/bind/db.local)

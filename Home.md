@@ -4,10 +4,12 @@
 
 * installer bind 9
 > `sudo apt-get install bind9`
-créer le fichier de dossier "zones"
-# mkdir /etc/bind/zones
-copier le ficher de base (/etc/bind/db.local)
-# cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
+
+* créer le fichier de dossier "zones"
+> `mkdir /etc/bind/zones`
+
+* copier le ficher de base (/etc/bind/db.local)
+> `cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be`
 le configurer
 # nano /etc/bind/zones/db.wt11.ephec-ti.be
 ;
